@@ -4,7 +4,7 @@ A bilingual personal homepage for research in 3D vision and experience in data e
 
 - 中文: https://jiaminghit.github.io/
 - English: https://jiaminghit.github.io/en/
-- Content baseline: finalized Chinese and English résumé, 30 October 2026.
+- The December 2026 research update draws on the current Chinese résumé and figures and results from the AlignmentDuo v2.0 manuscript.
 
 ## Editing
 
@@ -12,13 +12,14 @@ The website is static HTML, CSS and JavaScript, with no runtime dependencies, an
 
 | File | Purpose |
 | --- | --- |
-| `data/resume.json` | Authoritative bilingual education, work, research, teaching and skills content |
+| `data/resume.json` | Bilingual content, AlignmentDuo scene metrics, paper figure captions and image descriptions |
 | `scripts/build.mjs` | Page templates, translated interface labels, biography and metadata |
 | `assets/css/home.css` | Responsive visual design |
 | `assets/js/home.js` | Mobile navigation, section highlighting, language links and email copying |
 | `assets/files/resume-zh.pdf` | Chinese résumé |
 | `assets/files/resume-en.pdf` | English résumé |
 | `assets/files/curriculum_vitae.pdf` | Bilingual résumé; retains the original download URL |
+| `assets/img/alignmentduo/` | Paper figures from the AlignmentDuo repository's `paper/figures/`, with web-sized previews and full-size views |
 
 Update the content and PDF files together. Preserve the distinction between proxy metrics and ground-truth accuracy, and retain the reference-scale qualification on reconstruction results. Do not reintroduce the old template's example publications.
 

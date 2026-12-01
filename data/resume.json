@@ -1,7 +1,36 @@
 {
-  "updated": "2026-10-30",
+  "updated": "2026-12-01",
   "email": "jiamingyang_hit@163.com",
   "github": "https://github.com/Jiaminghit",
+  "alignmentDuo": {
+    "manuscriptTitle": "AlignmentDuo: Unifying Independent Aerial and Ground SfM Models via Cross-View Alignment and Structure Fusion",
+    "scenes": [
+      { "name": "Park", "groundPoses": 5419, "sharedPoints": 106574, "aerialRMSE": 1.659, "groundRMSE": 1.465, "medianRotation": 0.169 },
+      { "name": "Road", "groundPoses": 973, "sharedPoints": 38843, "aerialRMSE": 1.798, "groundRMSE": 1.542, "medianRotation": 0.257 }
+    ],
+    "figures": [
+      {
+        "id": "shared-points", "file": "shared-points.webp", "preview": "shared-points-1200.webp", "width": 2400, "height": 1811,
+        "zh": { "label": "共享点观测", "alt": "Park 环形步道和 Road 路段的共享点云，以及同一位置的航拍与地面照片。", "caption": "左侧的共享点勾勒出 Park 的环形步道和 Road 的道路走向。右侧每对照片中，相同编号标记同一个三维点。" },
+        "en": { "label": "Shared points", "alt": "Shared point clouds of the Park loop and the Road corridor alongside paired aerial and street-level photographs.", "caption": "The shared points trace the loop in Park and the corridor in Road. Within each photo pair, matching numbers mark the same 3D point." }
+      },
+      {
+        "id": "model-comparison", "file": "model-comparison.webp", "preview": "model-comparison-1200.webp", "width": 2400, "height": 1392,
+        "zh": { "label": "模型对比", "alt": "Park 和 Road 的参考点云与重建点云并排展示，中列放大 A、B 区域的地面相机视锥。", "caption": "左列是 Horizon-GS 官方参考模型，右列是 AlignmentDuo 的统一模型。中列叠加同一地面相机的两组位姿，便于比较相机的位置与朝向。" },
+        "en": { "label": "Model comparison", "alt": "Reference and reconstructed point clouds for Park and Road, with enlarged ground-camera frustums from regions A and B.", "caption": "The Horizon-GS reference is on the left and AlignmentDuo is on the right. The center overlays the corresponding ground cameras so their positions and orientations can be compared." }
+      },
+      {
+        "id": "pipeline", "file": "pipeline.webp", "preview": "pipeline-1200.webp", "width": 2400, "height": 1169,
+        "zh": { "label": "方法总览", "alt": "AlignmentDuo 从两套独立 SfM 模型出发，经过锚点构建、相似变换、结构融合和全局束调整得到统一模型。", "caption": "从左上角的两套独立重建出发，顺时针可见三维锚点构建、模型对齐、结构融合和全局束调整。左下角是最终的统一模型。" },
+        "en": { "label": "Pipeline", "alt": "AlignmentDuo pipeline from two independent SfM models through 3D anchors, similarity alignment, structure fusion and global bundle adjustment.", "caption": "Starting at the upper left, follow the two reconstructions clockwise through anchor construction, alignment, fusion and global bundle adjustment to the unified model at the lower left." }
+      },
+      {
+        "id": "merge-and-move", "file": "merge-and-move.svg", "width": 1115, "height": 292,
+        "zh": { "label": "Merge and Move", "alt": "Merge and Move 流程图展示近邻搜索、共享点初始化、位置优化与融合判定。", "caption": "蓝点和红点分别来自航拍和地面模型。绿色候选点的位置由两侧观测共同优化，通过重投影检验的点才被保留为共享点。" },
+        "en": { "label": "Merge and Move", "alt": "Merge and Move diagram showing the nearest-neighbor search, candidate initialization, point refinement and fusion test.", "caption": "Blue and red points come from the aerial and ground models. Observations from both views refine each green candidate, and the reprojection test determines which candidates become shared points." }
+      }
+    ]
+  },
   "locales": {
     "zh": {
       "education": [
@@ -32,10 +61,11 @@
           "date": "2026.09 – 至今",
           "title": "面向空地异构视角的几何一致三维高斯联合重建",
           "role": "硕士阶段研究方向",
-          "background": "课题背景：面向航拍与街拍图像的三维重建，研究跨视角几何关联与坐标系对齐，为后续 3D Gaussian Splatting 联合建模提供位姿和稀疏几何基础，现阶段聚焦 SfM 子模型重建与对齐。",
-          "bullets": [
-            "跨视角对齐： 构建“检索—匹配—关联—对齐—评测”五阶段流程。集成 MASt3R 检索与匹配，将二维对应关联至 SfM 三维点，结合 RANSAC 初值估计与双向重投影约束的七参数 Sim(3) 优化，实现空地坐标系对齐。在 Horizon-GS 数据集 Park 场景的 5,419 张地面图像对应的相机位姿上完成参考评测，归一化位置 RMSE 为参考尺度的 0.286%，旋转 RMSE 为 0.197°。",
-            "三维高斯重建： 在自采场景复现 3DGS、2DGS，理解可微高斯光栅化的 CUDA 实现。"
+          "background": "同一条路的航拍与地面照片分别重建后，两套模型各有自己的坐标系和尺度。AlignmentDuo 从跨视角图像匹配中构建三维锚点，将两套运动恢复结构（SfM）模型对齐，再融合两侧照片共同观测到的三维点。统一后的相机位姿与稀疏点云可用于后续三维高斯联合建模。",
+          "methods": [
+            { "title": "跨视角锚点与对齐", "text": "用 MASt3R 检索并匹配空地图像，沿两侧 SfM 观测轨迹将像素对应关联到三维点。以这些锚点估计 Sim(3) 相似变换，再用三维点间距离与双向交叉重投影误差细化尺度、旋转和平移。" },
+            { "title": "结构融合与全局优化", "text": "Merge and Move 在对齐后的点云中寻找互为最近邻的点对，固定相机位姿，用两侧图像观测优化候选共享点。两侧重投影误差的增量都满足阈值时才接受融合，最后通过全局束调整联合优化相机位姿与三维结构。" },
+            { "title": "三维高斯重建", "text": "在自采场景复现 3DGS 和 2DGS，并梳理了可微高斯光栅化的 CUDA 实现。" }
           ]
         },
         {
@@ -108,10 +138,11 @@
           "date": "2026.09 – Present",
           "title": "Joint Reconstruction with Geometrically Consistent 3D Gaussians from Heterogeneous Aerial and Ground Views",
           "role": "Master’s Research Focus",
-          "background": "Research background: Investigating cross-view geometric association and coordinate-system alignment for 3D reconstruction from aerial and street-view images, providing camera poses and sparse geometry for subsequent joint 3D Gaussian Splatting modeling. The current focus is SfM submodel reconstruction and alignment.",
-          "bullets": [
-            "Cross-view alignment: Built a five-stage “retrieval–matching–association–alignment–evaluation” pipeline. Integrated MASt3R for retrieval and matching, associated 2D correspondences with SfM 3D points, and combined RANSAC initialization with seven-parameter Sim(3) optimization constrained by bidirectional reprojection to align aerial and ground coordinate systems. Evaluated the camera poses corresponding to 5,419 ground-view images against a reference in the Park scene of the Horizon-GS dataset, achieving a normalized positional RMSE of 0.286% of the reference scale and a rotational RMSE of 0.197°.",
-            "3D Gaussian reconstruction: Reproduced 3DGS and 2DGS on self-captured scenes and developed an understanding of the CUDA implementation of differentiable Gaussian rasterization."
+          "background": "Reconstructing the same street separately from aerial and ground photos produces two structure-from-motion (SfM) models, each with its own coordinates and scale. AlignmentDuo builds 3D anchors from cross-view matches to align the models, then fuses points observed in both. The resulting camera poses and sparse geometry provide a starting point for joint 3D Gaussian Splatting.",
+          "methods": [
+            { "title": "Cross-view anchors and alignment", "text": "MASt3R retrieves and matches aerial and ground images. Following the SfM observation tracks links pixel matches to 3D point pairs. These anchors determine a Sim(3) similarity transform, whose scale, rotation and translation are refined using 3D distances and bidirectional cross-reprojection errors." },
+            { "title": "Structure fusion and global refinement", "text": "Merge and Move finds mutual nearest neighbors in the aligned clouds and refines a candidate point against both sets of observations with the cameras held fixed. Fusion is accepted when the increase in reprojection error is within tolerance in both views. Global bundle adjustment then jointly refines the camera poses and 3D structure." },
+            { "title": "3D Gaussian reconstruction", "text": "I reproduced 3DGS and 2DGS on scenes I captured and studied the CUDA implementation of differentiable Gaussian rasterization." }
           ]
         },
         {

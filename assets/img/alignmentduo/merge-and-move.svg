@@ -1,0 +1,1092 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 mergeandmove.svg Merge and Move -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.15in" height="2.92in" viewBox="0 0 802.8 210.24"
+		xml:space="preserve" color-interpolation-filters="sRGB" class="st85">
+	<v:documentProperties v:langID="2052" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvSubprocessMaster" v:prompt="" v:val="VT4(Rectangle)"/>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:#8a9ca4;stroke-width:0.95}
+		.st2 {fill:#e6eff5;stroke:none;stroke-width:0.25}
+		.st3 {fill:none;stroke:none;stroke-width:0.25}
+		.st4 {fill:#235575;font-family:Arial;font-size:1.24999em;font-weight:bold}
+		.st5 {stroke:#a3b2b8;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.7}
+		.st6 {fill:#192f40;font-family:Arial;font-size:0.833336em}
+		.st7 {fill:#192f40;font-family:Calibri;font-size:0.833336em}
+		.st8 {font-size:1em}
+		.st9 {stroke:#607481;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st10 {fill:#2a6bab;stroke:none;stroke-width:1.1}
+		.st11 {fill:#c63738;stroke:none;stroke-width:1.1}
+		.st12 {fill:#317e72;stroke:#196457;stroke-width:1.1}
+		.st13 {fill:#192f40;font-family:Cambria Math;font-size:0.833336em;font-style:italic}
+		.st14 {font-family:MS Gothic;font-size:1em}
+		.st15 {fill:#82aacc;stroke:none;stroke-width:1.1}
+		.st16 {fill:#e29a9a;stroke:none;stroke-width:1.1}
+		.st17 {fill:#e5f1ed;stroke:none;stroke-width:0.25}
+		.st18 {fill:#196457;font-family:Arial;font-size:1.24999em;font-weight:bold}
+		.st19 {fill:#192f40;font-family:Arial;font-size:0.75em}
+		.st20 {stroke:#235575;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2}
+		.st21 {stroke:#235575;stroke-dasharray:6.65,4.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.95}
+		.st22 {fill:#235575;font-family:Arial;font-size:0.666664em}
+		.st23 {stroke:#98502a;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2}
+		.st24 {stroke:#98502a;stroke-dasharray:6.65,4.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.95}
+		.st25 {fill:#ffffff;stroke:#607481;stroke-width:1.1}
+		.st26 {marker-end:url(#mrkr13-127);stroke:#196457;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st27 {fill:#196457;fill-opacity:1;stroke:#196457;stroke-opacity:1;stroke-width:0.37313432835821}
+		.st28 {fill:none;stroke:#317e72;stroke-width:1}
+		.st29 {fill:#192f40;font-family:Calibri;font-size:0.666664em}
+		.st30 {fill:#eef5fb;stroke:#2369a0;stroke-width:0.72}
+		.st31 {fill:#2369a0;font-family:Calibri;font-size:0.766663em}
+		.st32 {fill:#fcf3ec;stroke:#af581e;stroke-width:0.72}
+		.st33 {fill:#af581e;font-family:Calibri;font-size:0.766663em}
+		.st34 {stroke:#237e70;stroke-dasharray:6.3,4.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.9}
+		.st35 {stroke:#233a4c;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.25}
+		.st36 {fill:#ffffff;stroke:#237e70;stroke-width:1.25}
+		.st37 {fill:#237e70;stroke:#237e70;stroke-width:1.25}
+		.st38 {fill:#233a4c;font-family:Calibri;font-size:0.733337em}
+		.st39 {marker-end:url(#mrkr13-203);stroke:#192f40;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55}
+		.st40 {fill:#192f40;fill-opacity:1;stroke:#192f40;stroke-opacity:1;stroke-width:0.38083538083538}
+		.st41 {fill:#e5f1ed;stroke:#618c81;stroke-width:0.95}
+		.st42 {fill:#196457;font-family:Arial;font-size:1.08334em;font-weight:bold}
+		.st43 {marker-end:url(#mrkr13-225);stroke:#196457;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4}
+		.st44 {fill:#196457;fill-opacity:1;stroke:#196457;stroke-opacity:1;stroke-width:0.35714285714286}
+		.st45 {fill:#196457;font-family:Arial;font-size:0.983322em;font-weight:bold}
+		.st46 {fill:#98502a;font-family:Arial;font-size:0.983322em;font-weight:bold}
+		.st47 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:1}
+		.st48 {fill:#000000;stroke:none;stroke-linecap:butt;stroke-width:0.00296875}
+		.st49 {fill:#000000;stroke:none;stroke-linecap:butt;stroke-width:0.00207812}
+		.st50 {fill:#000000;stroke:none;stroke-linecap:butt;stroke-width:0.00209831}
+		.st51 {marker-end:url(#mrkr4-260);marker-start:url(#mrkr4-258);stroke:#284153;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st52 {fill:#284153;fill-opacity:1;stroke:#284153;stroke-opacity:1;stroke-width:0.35714285714286}
+		.st53 {fill:#000000;stroke:none;stroke-linecap:butt;stroke-width:0.003125}
+		.st54 {fill:#000000;stroke:none;stroke-linecap:butt;stroke-width:0.0021875}
+		.st55 {fill:#2a6bab;stroke:none;stroke-width:0.25}
+		.st56 {fill:#c63738;stroke:none;stroke-width:0.25}
+		.st57 {marker-end:url(#mrkr4-292);marker-start:url(#mrkr4-290);stroke:#2d3c48;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.9}
+		.st58 {fill:#2d3c48;fill-opacity:1;stroke:#2d3c48;stroke-opacity:1;stroke-width:0.33333333333333}
+		.st59 {fill:#156082;font-family:Calibri;font-size:0.666664em}
+		.st60 {fill:#c00000;font-family:Calibri;font-size:0.666664em}
+		.st61 {fill:#156082}
+		.st62 {stroke:#156082;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+		.st63 {fill:none;stroke:#156082;stroke-width:0.75}
+		.st64 {fill:#000000;font-family:Calibri;font-size:0.833336em}
+		.st65 {fill:#156082;font-family:Calibri;font-size:1.16666em}
+		.st66 {marker-end:url(#mrkr4-328);stroke:#4c606e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st67 {fill:#4c606e;fill-opacity:1;stroke:#4c606e;stroke-opacity:1;stroke-width:0.32075471698113}
+		.st68 {fill:#7f340d;font-family:Arial;font-size:0.666664em}
+		.st69 {marker-end:url(#mrkr4-344);stroke:#156082;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st70 {fill:#156082;fill-opacity:1;stroke:#156082;stroke-opacity:1;stroke-width:0.32075471698113}
+		.st71 {marker-end:url(#mrkr4-350);stroke:#7f340d;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st72 {fill:#7f340d;fill-opacity:1;stroke:#7f340d;stroke-opacity:1;stroke-width:0.32075471698113}
+		.st73 {fill:#fbf0e8;stroke:#98502a;stroke-width:0.8}
+		.st74 {fill:#98502a;font-family:Calibri;font-size:1.08334em;font-weight:bold}
+		.st75 {marker-end:url(#mrkr13-399);stroke:#98502a;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2}
+		.st76 {fill:#98502a;fill-opacity:1;stroke:#98502a;stroke-opacity:1;stroke-width:0.4}
+		.st77 {fill:#edf3f5;stroke:#526a77;stroke-width:0.9}
+		.st78 {fill:#304957;font-family:Calibri;font-size:0.941666em;font-weight:bold}
+		.st79 {fill:#ffffff;stroke:#526a77;stroke-width:0.8}
+		.st80 {fill:#304957;font-family:Calibri;font-size:0.883324em}
+		.st81 {marker-end:url(#mrkr13-411);stroke:#526a77;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2}
+		.st82 {fill:#526a77;fill-opacity:1;stroke:#526a77;stroke-opacity:1;stroke-width:0.4}
+		.st83 {fill:none;stroke:none;stroke-width:0.8}
+		.st84 {fill:#304957;font-family:Calibri;font-size:0.900009em}
+		.st85 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr13-127" class="st27" v:arrowType="13" v:arrowSize="2" v:setback="8.04" refX="-8.04" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.68,-2.68) "/>
+		</marker>
+		<marker id="mrkr13-203" class="st40" v:arrowType="13" v:arrowSize="2" v:setback="7.87742" refX="-7.8774193548387"
+				orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.6258064516129,-2.6258064516129) "/>
+		</marker>
+		<marker id="mrkr13-225" class="st44" v:arrowType="13" v:arrowSize="2" v:setback="8.4" refX="-8.4" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.8,-2.8) "/>
+		</marker>
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-258" class="st52" v:arrowType="4" v:arrowSize="1" v:setback="5.24" refX="5.24" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(2.8) "/>
+		</marker>
+		<marker id="mrkr4-260" class="st52" v:arrowType="4" v:arrowSize="1" v:setback="5.6" refX="-5.6" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-2.8,-2.8) "/>
+		</marker>
+		<marker id="mrkr4-290" class="st58" v:arrowType="4" v:arrowSize="1" v:setback="5.6" refX="5.6" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(3) "/>
+		</marker>
+		<marker id="mrkr4-292" class="st58" v:arrowType="4" v:arrowSize="1" v:setback="6" refX="-6" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3,-3) "/>
+		</marker>
+		<marker id="mrkr4-328" class="st67" v:arrowType="4" v:arrowSize="1" v:setback="6.23529" refX="-6.2352941176471"
+				orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.1176470588235,-3.1176470588235) "/>
+		</marker>
+		<marker id="mrkr4-344" class="st70" v:arrowType="4" v:arrowSize="1" v:setback="6.23529" refX="-6.2352941176471"
+				orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.1176470588235,-3.1176470588235) "/>
+		</marker>
+		<marker id="mrkr4-350" class="st72" v:arrowType="4" v:arrowSize="1" v:setback="6.23529" refX="-6.2352941176471"
+				orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.1176470588235,-3.1176470588235) "/>
+		</marker>
+		<marker id="mrkr13-399" class="st76" v:arrowType="13" v:arrowSize="1" v:setback="7.5" refX="-7.5" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.5,-2.5) "/>
+		</marker>
+		<marker id="mrkr13-411" class="st82" v:arrowType="13" v:arrowSize="1" v:setback="7.5" refX="-7.5" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.5,-2.5) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="msvThemeOrder" v:val="VT0(0):26"/>
+		</v:userDefs>
+		<title>Merge and Move</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="连接线" v:index="0"/>
+		<g id="group6-1" transform="translate(11.52,-72)" v:mID="6" v:groupContext="group">
+			<title>Candidate_search</title>
+			<g id="shape1-2" v:mID="1" v:groupContext="shape">
+				<title>工作表.1</title>
+				<rect x="0" y="80.64" width="158.4" height="129.6" class="st1"/>
+			</g>
+			<g id="shape2-4" v:mID="2" v:groupContext="shape" transform="translate(0.576,-96.624)">
+				<title>工作表.2</title>
+				<rect x="0" y="177.84" width="157.248" height="32.4" class="st2"/>
+			</g>
+			<g id="shape3-6" v:mID="3" v:groupContext="shape" transform="translate(3.6,-99)">
+				<title>工作表.3</title>
+				<desc>Candidate search</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="75.6" cy="195.84" width="151.21" height="28.8"/>
+				<rect x="0" y="181.44" width="151.2" height="28.8" class="st3"/>
+				<text x="13.08" y="200.34" class="st4" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Candidate search</text>			</g>
+			<g id="shape4-9" v:mID="4" v:groupContext="shape" transform="translate(0,-96.48)">
+				<title>工作表.4</title>
+				<path d="M0 210.24 L158.4 210.24" class="st5"/>
+			</g>
+			<g id="shape5-12" v:mID="5" v:groupContext="shape" transform="translate(39.7757,-75.4016)">
+				<title>工作表.5</title>
+				<desc>MNN</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="57.9742" cy="202.283" width="115.95" height="15.9145"/>
+				<rect x="0" y="194.326" width="115.948" height="15.9145" class="st3"/>
+				<text x="46.59" y="205.28" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>MNN</text>			</g>
+		</g>
+		<g id="group12-15" transform="translate(197.28,-72)" v:mID="12" v:groupContext="group">
+			<title>Merge</title>
+			<g id="shape7-16" v:mID="7" v:groupContext="shape">
+				<title>工作表.7</title>
+				<rect x="0" y="80.64" width="154.08" height="129.6" class="st1"/>
+			</g>
+			<g id="shape8-18" v:mID="8" v:groupContext="shape" transform="translate(0.576,-96.624)">
+				<title>工作表.8</title>
+				<rect x="0" y="177.84" width="152.928" height="32.4" class="st2"/>
+			</g>
+			<g id="shape9-20" v:mID="9" v:groupContext="shape" transform="translate(3.6,-99)">
+				<title>工作表.9</title>
+				<desc>Merge</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="73.44" cy="195.84" width="146.88" height="28.8"/>
+				<rect x="0" y="181.44" width="146.88" height="28.8" class="st3"/>
+				<text x="51.35" y="200.34" class="st4" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Merge</text>			</g>
+			<g id="shape10-23" v:mID="10" v:groupContext="shape" transform="translate(0,-96.48)">
+				<title>工作表.10</title>
+				<path d="M0 210.24 L154.08 210.24" class="st5"/>
+			</g>
+			<g id="shape130-26" v:mID="130" v:groupContext="shape" transform="translate(0.72,-65.4066)">
+				<title>Use_midpoint</title>
+				<desc>Midpoint</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="23.4" cy="196.56" width="46.8" height="27.36"/>
+				<rect x="0" y="182.88" width="46.8" height="27.36" class="st3"/>
+				<text x="4.64" y="199.56" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Midpoint</text>			</g>
+			<g id="shape131-29" v:mID="131" v:groupContext="shape" transform="translate(1.08,-1.9389)">
+				<title>Weight_by_local_support</title>
+				<desc>Local Support</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="23.04" cy="190.8" width="46.08" height="38.88"/>
+				<rect x="0" y="171.36" width="46.08" height="38.88" class="st3"/>
+				<text x="12.64" y="187.8" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Local<v:newlineChar/><tspan
+							x="6.81" dy="1.2em" class="st8">Support</tspan></text>			</g>
+			<g id="shape132-33" v:mID="132" v:groupContext="shape" transform="translate(65.52,-79.704)">
+				<title>Midpoint_segment</title>
+				<path d="M0 210.24 L69.12 210.24" class="st9"/>
+			</g>
+			<g id="shape133-36" v:mID="133" v:groupContext="shape" transform="translate(61.776,-75.96)">
+				<title>Midpoint_aerial</title>
+				<ellipse cx="3.744" cy="206.496" rx="3.744" ry="3.744" class="st10"/>
+			</g>
+			<g id="shape134-38" v:mID="134" v:groupContext="shape" transform="translate(130.896,-75.96)">
+				<title>Midpoint_ground</title>
+				<ellipse cx="3.744" cy="206.496" rx="3.744" ry="3.744" class="st11"/>
+			</g>
+			<g id="shape135-40" v:mID="135" v:groupContext="shape" transform="translate(96.624,-76.248)">
+				<title>Midpoint_initial_point</title>
+				<ellipse cx="3.456" cy="206.784" rx="3.456" ry="3.456" class="st12"/>
+			</g>
+			<g id="shape136-42" v:mID="136" v:groupContext="shape" transform="translate(99.72,-80.64)">
+				<title>Midpoint_symbol</title>
+				<desc>Y⁽⁰⁾</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="11.16" cy="204.48" width="22.32" height="11.52"/>
+				<rect x="0" y="198.72" width="22.32" height="11.52" class="st3"/>
+				<text x="0.81" y="207.72" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Y<tspan
+							class="st14">⁽</tspan><tspan class="st14">⁰</tspan><tspan class="st14">⁾</tspan></text>			</g>
+			<g id="shape137-48" v:mID="137" v:groupContext="shape" transform="translate(65.52,-19.5591)">
+				<title>Weighted_segment</title>
+				<path d="M0 210.24 L69.12 210.24" class="st9"/>
+			</g>
+			<g id="shape138-51" v:mID="138" v:groupContext="shape" transform="translate(61.776,-15.8151)">
+				<title>Weighted_aerial</title>
+				<ellipse cx="3.744" cy="206.496" rx="3.744" ry="3.744" class="st10"/>
+			</g>
+			<g id="shape139-53" v:mID="139" v:groupContext="shape" transform="translate(130.896,-15.8151)">
+				<title>Weighted_ground</title>
+				<ellipse cx="3.744" cy="206.496" rx="3.744" ry="3.744" class="st11"/>
+			</g>
+			<g id="shape140-55" v:mID="140" v:groupContext="shape" transform="translate(81.4176,-16.1031)">
+				<title>Weighted_initial_point</title>
+				<ellipse cx="3.456" cy="206.784" rx="3.456" ry="3.456" class="st12"/>
+			</g>
+			<g id="shape141-57" v:mID="141" v:groupContext="shape" transform="translate(84.5136,-20.4951)">
+				<title>Weighted_symbol</title>
+				<desc>Y⁽⁰⁾</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="11.16" cy="204.48" width="22.32" height="11.52"/>
+				<rect x="0" y="198.72" width="22.32" height="11.52" class="st3"/>
+				<text x="0.81" y="207.72" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Y<tspan
+							class="st14">⁽</tspan><tspan class="st14">⁰</tspan><tspan class="st14">⁾</tspan></text>			</g>
+			<g id="shape143-63" v:mID="143" v:groupContext="shape" transform="translate(56.088,-24.2391)">
+				<title>Aerial_neighbor_1</title>
+				<ellipse cx="1.512" cy="208.728" rx="1.512" ry="1.512" class="st15"/>
+			</g>
+			<g id="shape144-65" v:mID="144" v:groupContext="shape" transform="translate(64.008,-27.1191)">
+				<title>Aerial_neighbor_2</title>
+				<ellipse cx="1.512" cy="208.728" rx="1.512" ry="1.512" class="st15"/>
+			</g>
+			<g id="shape145-67" v:mID="145" v:groupContext="shape" transform="translate(71.208,-24.2391)">
+				<title>Aerial_neighbor_3</title>
+				<ellipse cx="1.512" cy="208.728" rx="1.512" ry="1.512" class="st15"/>
+			</g>
+			<g id="shape146-69" v:mID="146" v:groupContext="shape" transform="translate(59.688,-11.2791)">
+				<title>Aerial_neighbor_4</title>
+				<ellipse cx="1.512" cy="208.728" rx="1.512" ry="1.512" class="st15"/>
+			</g>
+			<g id="shape147-71" v:mID="147" v:groupContext="shape" transform="translate(69.768,-11.2791)">
+				<title>Aerial_neighbor_5</title>
+				<ellipse cx="1.512" cy="208.728" rx="1.512" ry="1.512" class="st15"/>
+			</g>
+			<g id="shape148-73" v:mID="148" v:groupContext="shape" transform="translate(138.888,-23.5191)">
+				<title>Ground_neighbor_1</title>
+				<ellipse cx="1.512" cy="208.728" rx="1.512" ry="1.512" class="st16"/>
+			</g>
+			<g id="shape149-75" v:mID="149" v:groupContext="shape" transform="translate(136.728,-11.2791)">
+				<title>Ground_neighbor_2</title>
+				<ellipse cx="1.512" cy="208.728" rx="1.512" ry="1.512" class="st16"/>
+			</g>
+		</g>
+		<g id="group31-77" transform="translate(378.72,-72)" v:mID="31" v:groupContext="group">
+			<title>Move</title>
+			<g id="shape13-78" v:mID="13" v:groupContext="shape">
+				<title>工作表.13</title>
+				<rect x="0" y="80.64" width="194.4" height="129.6" class="st1"/>
+			</g>
+			<g id="shape14-80" v:mID="14" v:groupContext="shape" transform="translate(0.576,-96.624)">
+				<title>工作表.14</title>
+				<rect x="0" y="177.84" width="193.248" height="32.4" class="st17"/>
+			</g>
+			<g id="shape15-82" v:mID="15" v:groupContext="shape" transform="translate(3.6,-99)">
+				<title>工作表.15</title>
+				<desc>Move</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="93.6" cy="195.84" width="187.2" height="28.8"/>
+				<rect x="0" y="181.44" width="187.2" height="28.8" class="st3"/>
+				<text x="74.43" y="200.34" class="st18" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Move</text>			</g>
+			<g id="shape16-85" v:mID="16" v:groupContext="shape" transform="translate(0,-96.48)">
+				<title>工作表.16</title>
+				<path d="M0 210.24 L194.4 210.24" class="st5"/>
+			</g>
+			<g id="shape17-88" v:mID="17" v:groupContext="shape" transform="translate(3.39024,-12.1068)">
+				<title>工作表.17</title>
+				<desc>Using Aerial and Ground Observation tracks</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="95.04" cy="200.52" width="190.08" height="19.44"/>
+				<rect x="0" y="190.8" width="190.08" height="19.44" class="st3"/>
+				<text x="7" y="203.22" class="st19" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Using Aerial and Ground Observation tracks</text>			</g>
+			<g id="shape18-91" v:mID="18" v:groupContext="shape" transform="translate(-69.8385,-34.1252) rotate(-27.7585)">
+				<title>工作表.18</title>
+				<path d="M0 210.24 L15.46 210.24" class="st20"/>
+			</g>
+			<g id="shape19-94" v:mID="19" v:groupContext="shape" transform="translate(252,144.72) rotate(90)">
+				<title>工作表.19</title>
+				<path d="M0 210.24 L14.4 210.24" class="st20"/>
+			</g>
+			<g id="shape20-97" v:mID="20" v:groupContext="shape" transform="translate(-56.1585,345.165) rotate(-152.241)">
+				<title>工作表.20</title>
+				<path d="M0 210.24 L15.46 210.24" class="st20"/>
+			</g>
+			<g id="shape21-100" v:mID="21" v:groupContext="shape" transform="translate(28.1367,-57.8782) rotate(-3.71529)">
+				<title>工作表.21</title>
+				<path d="M0 210.24 L55.56 210.24" class="st21"/>
+			</g>
+			<g id="shape22-103" v:mID="22" v:groupContext="shape" transform="translate(-0.578268,-44.4752)">
+				<title>工作表.22</title>
+				<desc>Fixed Aerial camera</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="15.4091" cy="198.887" width="30.82" height="22.7059"/>
+				<rect x="0" y="187.534" width="30.8183" height="22.7059" class="st3"/>
+				<text x="5.63" y="191.69" class="st22" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Fixed <tspan
+							x="5.18" dy="1.2em" class="st8">Aerial </tspan><tspan x="2.07" dy="1.2em" class="st8">camera</tspan></text>			</g>
+			<g id="shape23-108" v:mID="23" v:groupContext="shape" transform="translate(68.4015,337.965) rotate(-152.241)">
+				<title>工作表.23</title>
+				<path d="M0 210.24 L15.46 210.24" class="st23"/>
+			</g>
+			<g id="shape24-111" v:mID="24" v:groupContext="shape" transform="translate(362.88,144.72) rotate(90)">
+				<title>工作表.24</title>
+				<path d="M0 210.24 L14.4 210.24" class="st23"/>
+			</g>
+			<g id="shape25-114" v:mID="25" v:groupContext="shape" transform="translate(54.7215,-26.9252) rotate(-27.7585)">
+				<title>工作表.25</title>
+				<path d="M0 210.24 L15.46 210.24" class="st23"/>
+			</g>
+			<g id="shape26-117" v:mID="26" v:groupContext="shape" transform="translate(139.017,361.718) rotate(-176.285)">
+				<title>工作表.26</title>
+				<path d="M0 210.24 L55.56 210.24" class="st24"/>
+			</g>
+			<g id="shape28-120" v:mID="28" v:groupContext="shape" transform="translate(77.904,-40.464)">
+				<title>工作表.28</title>
+				<ellipse cx="3.456" cy="206.784" rx="3.456" ry="3.456" class="st25"/>
+			</g>
+			<g id="shape29-122" v:mID="29" v:groupContext="shape" transform="translate(-74.8801,26.1477) rotate(-49.4884)">
+				<title>工作表.29</title>
+				<path d="M0 210.24 L2.9 210.24" class="st26"/>
+			</g>
+			<g id="shape30-128" v:mID="30" v:groupContext="shape" transform="translate(93.096,-57.816)">
+				<title>工作表.30</title>
+				<ellipse cx="4.104" cy="206.136" rx="4.104" ry="4.104" class="st12"/>
+			</g>
+			<g id="shape181-130" v:mID="181" v:groupContext="shape" transform="translate(58.3654,-68.8819)">
+				<title>MoveCandidateSharedPointLabel</title>
+				<desc>Candidate shared point</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="38.8346" cy="202.539" width="77.67" height="15.4018"/>
+				<rect x="0" y="194.838" width="77.6693" height="15.4018" class="st28"/>
+				<text x="0.87" y="204.94" class="st29" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Candidate shared point</text>			</g>
+		</g>
+		<g id="group37-133" transform="translate(600.48,-72)" v:mID="37" v:groupContext="group">
+			<title>Fusion_test</title>
+			<g id="shape32-134" v:mID="32" v:groupContext="shape">
+				<title>工作表.32</title>
+				<rect x="0" y="80.64" width="190.08" height="129.6" class="st1"/>
+			</g>
+			<g id="shape33-136" v:mID="33" v:groupContext="shape" transform="translate(0.576,-96.624)">
+				<title>工作表.33</title>
+				<rect x="0" y="177.84" width="188.928" height="32.4" class="st17"/>
+			</g>
+			<g id="shape34-138" v:mID="34" v:groupContext="shape" transform="translate(3.6,-99)">
+				<title>工作表.34</title>
+				<desc>Fusion test</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="91.44" cy="195.84" width="182.88" height="28.8"/>
+				<rect x="0" y="181.44" width="182.88" height="28.8" class="st3"/>
+				<text x="51.44" y="200.34" class="st18" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Fusion test</text>			</g>
+			<g id="shape35-141" v:mID="35" v:groupContext="shape" transform="translate(0,-96.48)">
+				<title>工作表.35</title>
+				<path d="M0 210.24 L190.08 210.24" class="st5"/>
+			</g>
+			<g id="shape184-144" v:mID="184" v:groupContext="shape" transform="translate(6.48,-39.6)">
+				<title>Aerial_image_plane</title>
+				<rect x="0" y="176.832" width="81.36" height="33.408" class="st30"/>
+			</g>
+			<g id="shape185-146" v:mID="185" v:groupContext="shape" transform="translate(5.76,-60.048)">
+				<title>Aerial_view_label</title>
+				<desc>Aerial</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="17.64" cy="204.12" width="35.28" height="12.24"/>
+				<rect x="0" y="198" width="35.28" height="12.24" class="st3"/>
+				<text x="6.77" y="206.88" class="st31" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Aerial</text>			</g>
+			<g id="shape186-149" v:mID="186" v:groupContext="shape" transform="translate(102.24,-39.6)">
+				<title>Ground_image_plane</title>
+				<rect x="0" y="176.832" width="81.36" height="33.408" class="st32"/>
+			</g>
+			<g id="shape187-151" v:mID="187" v:groupContext="shape" transform="translate(146.88,-60.048)">
+				<title>Ground_view_label</title>
+				<desc>Ground</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="17.64" cy="204.12" width="35.28" height="12.24"/>
+				<rect x="0" y="198" width="35.28" height="12.24" class="st3"/>
+				<text x="3.46" y="206.88" class="st33" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Ground</text>			</g>
+			<g id="shape188-154" v:mID="188" v:groupContext="shape" transform="translate(216.928,300.182) rotate(144.567)">
+				<title>Aerial_projection_ray</title>
+				<path d="M0 210.24 L45.95 210.24" class="st34"/>
+			</g>
+			<g id="shape189-157" v:mID="189" v:groupContext="shape" transform="translate(-13.0716,-44.4503) rotate(-11.8887)">
+				<title>Aerial_pixel_residual</title>
+				<path d="M0 210.24 L27.96 210.24" class="st35"/>
+			</g>
+			<g id="shape191-160" v:mID="191" v:groupContext="shape" transform="translate(-121.446,15.6419) rotate(-45)">
+				<title>Aerial_observed_pixel_up</title>
+				<path d="M0 210.24 L8.55 210.24" class="st35"/>
+			</g>
+			<g id="shape192-163" v:mID="192" v:groupContext="shape" transform="translate(175.878,9.59387) rotate(45)">
+				<title>Aerial_observed_pixel_down</title>
+				<path d="M0 210.24 L8.55 210.24" class="st35"/>
+			</g>
+			<g id="shape193-166" v:mID="193" v:groupContext="shape" transform="translate(54.792,-51.912)">
+				<title>Aerial_reprojected_pixel</title>
+				<ellipse cx="2.808" cy="207.432" rx="2.808" ry="2.808" class="st36"/>
+			</g>
+			<g id="shape194-168" v:mID="194" v:groupContext="shape" transform="translate(216.928,-42.4216) rotate(35.4333)">
+				<title>Ground_projection_ray</title>
+				<path d="M0 210.24 L45.95 210.24" class="st34"/>
+			</g>
+			<g id="shape195-171" v:mID="195" v:groupContext="shape" transform="translate(120.049,367.437) rotate(-168.69)">
+				<title>Ground_pixel_residual</title>
+				<path d="M0 210.24 L29.37 210.24" class="st35"/>
+			</g>
+			<g id="shape197-174" v:mID="197" v:groupContext="shape" transform="translate(9.59387,15.6419) rotate(-45)">
+				<title>Ground_observed_pixel_up</title>
+				<path d="M0 210.24 L8.55 210.24" class="st35"/>
+			</g>
+			<g id="shape198-177" v:mID="198" v:groupContext="shape" transform="translate(306.918,9.59387) rotate(45)">
+				<title>Ground_observed_pixel_down</title>
+				<path d="M0 210.24 L8.55 210.24" class="st35"/>
+			</g>
+			<g id="shape199-180" v:mID="199" v:groupContext="shape" transform="translate(129.672,-51.912)">
+				<title>Ground_reprojected_pixel</title>
+				<ellipse cx="2.808" cy="207.432" rx="2.808" ry="2.808" class="st36"/>
+			</g>
+			<g id="shape200-182" v:mID="200" v:groupContext="shape" transform="translate(91.296,-77.616)">
+				<title>Candidate_shared_point</title>
+				<ellipse cx="3.744" cy="206.496" rx="3.744" ry="3.744" class="st37"/>
+			</g>
+			<g id="shape202-184" v:mID="202" v:groupContext="shape" transform="translate(-138.265,33.5041) rotate(-45)">
+				<title>Observed_key_up</title>
+				<path d="M0 210.24 L6.92 210.24" class="st35"/>
+			</g>
+			<g id="shape203-187" v:mID="203" v:groupContext="shape" transform="translate(159.06,28.6081) rotate(45)">
+				<title>Observed_key_down</title>
+				<path d="M0 210.24 L6.92 210.24" class="st35"/>
+			</g>
+			<g id="shape204-190" v:mID="204" v:groupContext="shape" transform="translate(17.5255,-24.6898)">
+				<title>Observed_key_text</title>
+				<desc>Observed pixel</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="33.48" cy="204.12" width="66.97" height="12.24"/>
+				<rect x="0" y="198" width="66.96" height="12.24" class="st3"/>
+				<text x="0" y="206.76" class="st38" v:langID="2052"><v:paragraph/><v:tabList/>Observed pixel</text>			</g>
+			<g id="shape205-193" v:mID="205" v:groupContext="shape" transform="translate(99.72,-28.728)">
+				<title>Reprojected_key</title>
+				<ellipse cx="2.52" cy="207.72" rx="2.52" ry="2.52" class="st36"/>
+			</g>
+			<g id="shape206-195" v:mID="206" v:groupContext="shape" transform="translate(107.64,-25.416)">
+				<title>Reprojected_key_text</title>
+				<desc>Reprojected pixel</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="36.36" cy="204.12" width="72.72" height="12.24"/>
+				<rect x="0" y="198" width="72.72" height="12.24" class="st3"/>
+				<text x="0" y="206.76" class="st38" v:langID="2052"><v:paragraph/><v:tabList/>Reprojected pixel</text>			</g>
+		</g>
+		<g id="shape38-198" v:mID="38" v:groupContext="shape" transform="translate(169.92,-136.8)">
+			<title>工作表.38</title>
+			<path d="M0 210.24 L15.15 210.24" class="st39"/>
+		</g>
+		<g id="shape39-204" v:mID="39" v:groupContext="shape" transform="translate(351.36,-136.8)">
+			<title>工作表.39</title>
+			<path d="M0 210.24 L15.15 210.24" class="st39"/>
+		</g>
+		<g id="shape40-209" v:mID="40" v:groupContext="shape" transform="translate(573.12,-136.8)">
+			<title>工作表.40</title>
+			<path d="M0 210.24 L15.15 210.24" class="st39"/>
+		</g>
+		<g id="group43-214" transform="translate(656.64,-8.64)" v:mID="43" v:groupContext="group">
+			<title>Accepted_point</title>
+			<g id="shape41-215" v:mID="41" v:groupContext="shape">
+				<title>工作表.41</title>
+				<rect x="0" y="182.88" width="133.92" height="27.36" class="st41"/>
+			</g>
+			<g id="shape42-217" v:mID="42" v:groupContext="shape" transform="translate(1.44,-2.16)">
+				<title>工作表.42</title>
+				<desc>Keep shared point</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="65.52" cy="198" width="131.04" height="24.48"/>
+				<rect x="0" y="185.76" width="131.04" height="24.48" class="st3"/>
+				<text x="8.82" y="201.9" class="st42" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Keep shared point</text>			</g>
+		</g>
+		<g id="shape44-220" v:mID="44" v:groupContext="shape" transform="translate(933.84,138.24) rotate(90)">
+			<title>工作表.44</title>
+			<path d="M0 210.24 L24.24 210.24" class="st43"/>
+		</g>
+		<g id="shape45-226" v:mID="45" v:groupContext="shape" transform="translate(729.36,-47.52)">
+			<title>工作表.45</title>
+			<desc>Accept</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="23.4" cy="200.16" width="46.8" height="20.16"/>
+			<rect x="0" y="190.08" width="46.8" height="20.16" class="st3"/>
+			<text x="0" y="203.7" class="st45" v:langID="2052"><v:paragraph/><v:tabList/>Accept</text>		</g>
+		<g id="shape47-229" v:mID="47" v:groupContext="shape" transform="translate(578.16,-46.8)">
+			<title>工作表.47</title>
+			<desc>Reject</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.48" cy="200.16" width="48.96" height="20.16"/>
+			<rect x="0" y="190.08" width="48.96" height="20.16" class="st3"/>
+			<text x="13.54" y="203.7" class="st46" v:langID="2052"><v:paragraph v:horizAlign="2"/><v:tabList/>Reject</text>		</g>
+		<g id="group60-232" transform="translate(59.8214,-137.315)" v:mID="60" v:groupContext="group">
+			<title>AerialPointSet</title>
+			<g id="group61-233" v:mID="61" v:groupContext="group">
+				<title>figure_1</title>
+				<g id="shape62-234" v:mID="62" v:groupContext="shape">
+					<title>工作表.62</title>
+					<rect x="0" y="194.276" width="21.5982" height="15.9639" class="st47"/>
+				</g>
+				<g id="group63-236" transform="translate(0.677439,-0.88023)" v:mID="63" v:groupContext="group">
+					<title>工作表.63</title>
+					<g id="shape64-237" v:mID="64" v:groupContext="shape" transform="translate(9.49241E-14,408.258) scale(1,-1)">
+						<title>STIXNonUnicode-Italic-e244</title>
+						<path d="M7.25 206.69 L7.42 204.99 C7.94 205.23 8.34 205.42 8.65 205.57 C8.95 205.72 9.3 205.91 9.7 206.14
+									 C10.11 206.38 10.42 206.59 10.64 206.78 C10.86 206.97 11.05 207.18 11.21 207.42 C11.37 207.66
+									 11.46 207.9 11.46 208.15 C11.46 208.44 11.34 208.58 11.12 208.58 C11.08 208.58 11.02 208.55
+									 10.94 208.47 C10.85 208.4 10.72 208.37 10.53 208.37 C10.34 208.37 10.19 208.45 10.08 208.61
+									 C9.97 208.78 9.92 208.98 9.92 209.21 C9.92 209.51 10.03 209.76 10.26 209.95 C10.49 210.14 10.78
+									 210.24 11.15 210.24 C11.51 210.24 11.82 210.09 12.1 209.79 C12.37 209.5 12.51 209.08 12.51 208.55
+									 C12.51 207.74 12.12 207.03 11.35 206.41 C10.58 205.8 9.31 205.08 7.55 204.26 L7.99 201.19 C8.16
+									 199.97 8.56 199.36 9.19 199.36 C9.63 199.36 9.97 199.55 10.21 199.94 L10.55 199.69 C10.08 198.73
+									 9.37 198.25 8.41 198.25 C7.81 198.25 7.33 198.47 6.98 198.91 C6.62 199.35 6.37 200.15 6.23 201.3
+									 L5.94 203.6 C4.05 202.66 2.77 201.93 2.09 201.41 C1.41 200.88 1.07 200.38 1.07 199.91 C1.07
+									 199.74 1.12 199.66 1.21 199.66 C1.24 199.66 1.3 199.69 1.39 199.74 C1.49 199.79 1.58 199.82
+									 1.68 199.82 C2.15 199.82 2.39 199.57 2.39 199.07 C2.39 198.8 2.28 198.55 2.06 198.34 C1.84 198.13
+									 1.53 198.02 1.12 198.02 C0.81 198.02 0.55 198.14 0.33 198.38 C0.11 198.63 0 198.97 0 199.43
+									 C0 199.9 0.13 200.35 0.4 200.76 C0.67 201.17 1.07 201.57 1.61 201.95 C2.14 202.34 2.72 202.7
+									 3.35 203.05 C3.97 203.39 4.73 203.79 5.62 204.24 C5.73 204.29 5.81 204.33 5.85 204.35 L5.43
+									 207.08 C5.22 208.33 4.84 208.95 4.28 208.95 C3.83 208.95 3.49 208.75 3.25 208.35 L2.85 208.53
+									 C3.34 209.55 4.08 210.06 5.07 210.06 C5.67 210.06 6.16 209.8 6.51 209.28 C6.87 208.77 7.11 207.9
+									 7.25 206.69 Z" class="st48"/>
+					</g>
+					<g id="shape65-239" v:mID="65" v:groupContext="shape" transform="translate(11.3084,405.612) scale(1,-1)">
+						<title>STIXGeneral-Italic-41</title>
+						<path d="M7.68 201.9 L4.62 201.9 L4.62 202.1 C5 202.11 5.25 202.17 5.38 202.27 C5.51 202.37 5.58 202.53 5.58
+									 202.76 C5.58 202.83 5.57 202.93 5.56 203.08 L5.31 204.72 L2.56 204.72 L1.82 203.33 C1.64 202.99
+									 1.55 202.72 1.55 202.51 C1.55 202.26 1.81 202.12 2.32 202.1 L2.32 201.9 L0 201.9 L0 202.1 C0.28
+									 202.16 0.51 202.29 0.69 202.5 C0.87 202.7 1.2 203.22 1.67 204.05 L5.23 210.24 L5.56 210.24 L6.71
+									 203.33 C6.79 202.82 6.89 202.49 7.01 202.35 C7.12 202.21 7.35 202.12 7.68 202.1 L7.68 201.9
+									 ZM5.25 205.17 L4.68 208.45 L2.82 205.17 L5.25 205.17 Z" class="st49"/>
+					</g>
+				</g>
+			</g>
+		</g>
+		<g id="group66-241" transform="translate(137.12,-135.526)" v:mID="66" v:groupContext="group">
+			<title>AlignedGroundPointSet</title>
+			<g id="group67-242" v:mID="67" v:groupContext="group">
+				<title>figure_1</title>
+				<g id="shape68-243" v:mID="68" v:groupContext="shape">
+					<title>工作表.68</title>
+					<rect x="0" y="190.699" width="21.5982" height="19.5412" class="st47"/>
+				</g>
+				<g id="group69-245" transform="translate(0.741957,-0.884981)" v:mID="69" v:groupContext="group">
+					<title>工作表.69</title>
+					<g id="shape70-246" v:mID="70" v:groupContext="shape" transform="translate(0.879289,402.551) scale(1,-1)">
+						<title>STIXSizeTwoSym-Regular-303</title>
+						<path d="M13.16 210.24 L13.52 210.24 C13.27 208.84 12.23 208.14 10.39 208.14 C9.95 208.14 9.57 208.16 9.23
+									 208.19 C8.89 208.23 8.61 208.27 8.39 208.32 C8.18 208.37 7.77 208.46 7.18 208.6 C6.59 208.73
+									 6.05 208.86 5.54 208.97 C4.19 209.26 3.27 209.4 2.76 209.4 C1.43 209.4 0.63 208.98 0.36 208.14
+									 L0 208.14 C0.25 209.54 1.24 210.24 2.97 210.24 C3.81 210.24 5.45 209.96 7.89 209.4 C9.15 209.1
+									 10.1 208.96 10.73 208.96 C12.14 208.96 12.95 209.38 13.16 210.24 Z" class="st50"/>
+					</g>
+					<g id="shape71-248" v:mID="71" v:groupContext="shape" transform="translate(0,407.094) scale(1,-1)">
+						<title>STIXNonUnicode-Italic-e244</title>
+						<path d="M7.94 206.35 L8.13 204.49 C8.69 204.75 9.14 204.97 9.47 205.13 C9.8 205.29 10.19 205.5 10.63 205.75
+									 C11.07 206.01 11.41 206.24 11.65 206.45 C11.9 206.66 12.11 206.89 12.28 207.15 C12.46 207.41
+									 12.55 207.68 12.55 207.95 C12.55 208.27 12.42 208.42 12.17 208.42 C12.13 208.42 12.07 208.38
+									 11.98 208.3 C11.89 208.23 11.74 208.19 11.53 208.19 C11.32 208.19 11.16 208.28 11.04 208.46
+									 C10.92 208.64 10.87 208.86 10.87 209.11 C10.87 209.45 10.99 209.72 11.24 209.93 C11.48 210.14
+									 11.81 210.24 12.21 210.24 C12.6 210.24 12.95 210.08 13.25 209.75 C13.55 209.43 13.7 208.97 13.7
+									 208.38 C13.7 207.5 13.28 206.72 12.43 206.05 C11.58 205.38 10.2 204.59 8.27 203.69 L8.75 200.33
+									 C8.94 198.99 9.37 198.32 10.06 198.32 C10.55 198.32 10.92 198.53 11.18 198.96 L11.55 198.69
+									 C11.04 197.63 10.26 197.11 9.21 197.11 C8.55 197.11 8.03 197.35 7.64 197.83 C7.25 198.31 6.98
+									 199.19 6.82 200.45 L6.51 202.97 C4.44 201.94 3.03 201.14 2.29 200.56 C1.54 199.99 1.17 199.45
+									 1.17 198.92 C1.17 198.74 1.22 198.65 1.33 198.65 C1.35 198.65 1.42 198.68 1.52 198.74 C1.63
+									 198.8 1.73 198.83 1.84 198.83 C2.36 198.83 2.62 198.55 2.62 198.01 C2.62 197.71 2.5 197.44 2.26
+									 197.21 C2.02 196.97 1.67 196.85 1.23 196.85 C0.89 196.85 0.6 196.99 0.36 197.25 C0.12 197.52
+									 0 197.9 0 198.4 C0 198.92 0.15 199.4 0.44 199.85 C0.73 200.3 1.17 200.74 1.76 201.16 C2.34 201.59
+									 2.98 201.99 3.66 202.36 C4.35 202.74 5.18 203.18 6.16 203.67 C6.27 203.73 6.36 203.76 6.41 203.79
+									 L5.94 206.78 C5.72 208.15 5.3 208.83 4.69 208.83 C4.2 208.83 3.82 208.61 3.56 208.17 L3.13 208.36
+									 C3.66 209.48 4.47 210.04 5.55 210.04 C6.21 210.04 6.74 209.76 7.13 209.19 C7.52 208.63 7.79
+									 207.68 7.94 206.35 Z" class="st48"/>
+					</g>
+					<g id="shape72-250" v:mID="72" v:groupContext="shape" transform="translate(15.8271,404.209) scale(1,-1)">
+						<title>STIXGeneral-Italic-47</title>
+						<path d="M9.18 205.49 L9.18 205.27 C8.73 205.24 8.42 205.16 8.25 205.04 C8.08 204.92 7.95 204.66 7.85 204.28
+									 L7.18 201.72 C6.16 201.15 5.08 200.87 3.93 200.87 C2.68 200.87 1.71 201.22 1.01 201.91 C0.69
+									 202.23 0.44 202.63 0.27 203.12 C0.09 203.6 0 204.08 0 204.55 C0 205.5 0.23 206.38 0.69 207.21
+									 C1.14 208.04 1.75 208.72 2.51 209.26 C3.46 209.91 4.46 210.24 5.52 210.24 C6.18 210.24 6.79
+									 210.13 7.36 209.91 C7.59 209.82 7.8 209.78 7.96 209.78 C8.29 209.78 8.56 209.93 8.78 210.24
+									 L8.99 210.17 L8.32 207.47 L8.07 207.51 C8.04 208.1 7.87 208.58 7.56 208.97 C7.12 209.51 6.48
+									 209.78 5.63 209.78 C4.56 209.78 3.67 209.32 2.96 208.42 C2.5 207.84 2.15 207.19 1.89 206.46
+									 C1.63 205.73 1.51 204.99 1.51 204.24 C1.51 203.34 1.75 202.63 2.23 202.13 C2.72 201.63 3.4 201.38
+									 4.28 201.38 C4.92 201.38 5.4 201.53 5.71 201.84 C5.79 201.92 5.87 202.05 5.93 202.21 C6 202.37
+									 6.1 202.71 6.25 203.23 C6.49 204.02 6.6 204.54 6.6 204.77 C6.6 205.04 6.39 205.19 5.96 205.23
+									 L5.52 205.27 L5.52 205.49 L9.18 205.49 Z" class="st49"/>
+					</g>
+				</g>
+			</g>
+		</g>
+		<g id="shape73-252" v:mID="73" v:groupContext="shape" transform="translate(81.4196,-145.296)">
+			<title>工作表.73</title>
+			<path d="M5.24 210.24 L5.6 210.24 L50.1 210.24" class="st51"/>
+		</g>
+		<g id="group97-261" transform="translate(98.9552,-80.2205)" v:mID="97" v:groupContext="group">
+			<title>CandidateDistanceFilter</title>
+			<g id="group98-262" v:mID="98" v:groupContext="group">
+				<title>figure_1</title>
+				<g id="shape99-263" v:mID="99" v:groupContext="shape">
+					<title>工作表.99</title>
+					<rect x="0" y="192.601" width="62.6196" height="17.6393" class="st47"/>
+				</g>
+				<g id="group100-265" transform="translate(0.26459,-0.526148)" v:mID="100" v:groupContext="group">
+					<title>工作表.100</title>
+					<g id="shape101-266" v:mID="101" v:groupContext="shape" transform="translate(5.9952E-14,403.543) scale(1,-1)">
+						<title>STIXGeneral-Italic-64</title>
+						<path d="M8.92 210.24 L9.03 210.14 L8.34 207.45 L7.28 203.59 C6.52 200.78 6.14 199.33 6.14 199.25 C6.14 199.02
+									 6.24 198.9 6.45 198.9 C6.61 198.9 6.77 198.97 6.94 199.12 C7.11 199.27 7.43 199.61 7.9 200.15
+									 L8.11 199.97 C7.21 198.63 6.34 197.96 5.52 197.96 C5.3 197.96 5.12 198.03 4.99 198.18 C4.86
+									 198.32 4.8 198.51 4.8 198.76 C4.8 199.11 4.87 199.63 5.03 200.33 C4.52 199.47 4.02 198.87 3.54
+									 198.52 C3.05 198.17 2.5 198 1.89 198 C1.3 198 0.84 198.18 0.5 198.54 C0.17 198.9 0 199.4 0 200.06
+									 C0 201.46 0.57 202.8 1.7 204.07 C2.84 205.34 3.99 205.97 5.15 205.97 C5.52 205.97 5.78 205.89
+									 5.95 205.72 C6.12 205.56 6.24 205.3 6.3 204.95 L6.31 204.95 L7.11 207.82 C7.27 208.4 7.36 208.82
+									 7.36 209.08 C7.36 209.26 7.29 209.38 7.16 209.43 C7.03 209.47 6.72 209.51 6.23 209.53 L6.23
+									 209.83 C7.13 209.92 8.03 210.05 8.92 210.24 ZM6.01 204.56 C6.01 204.87 5.93 205.11 5.76 205.29
+									 C5.59 205.47 5.4 205.57 5.19 205.57 C4.63 205.57 4.1 205.3 3.58 204.76 C2.99 204.13 2.5 203.39
+									 2.12 202.52 C1.73 201.66 1.54 200.86 1.54 200.13 C1.54 199.73 1.63 199.42 1.81 199.19 C1.99
+									 198.96 2.24 198.85 2.56 198.85 C3.09 198.85 3.62 199.13 4.16 199.71 C4.7 200.29 5.15 201.02
+									 5.49 201.91 C5.84 202.81 6.01 203.69 6.01 204.56 Z" class="st53"/>
+					</g>
+					<g id="shape102-268" v:mID="102" v:groupContext="shape" transform="translate(9.16087,409.848) scale(1,-1)">
+						<title>STIXGeneral-Italic-69</title>
+						<path d="M2.65 209.56 C2.65 209.39 2.59 209.24 2.48 209.12 C2.36 208.99 2.21 208.93 2.05 208.93 C1.87 208.93
+									 1.72 208.99 1.62 209.11 C1.51 209.23 1.46 209.39 1.46 209.58 C1.46 209.77 1.51 209.93 1.62 210.05
+									 C1.73 210.18 1.87 210.24 2.04 210.24 C2.2 210.24 2.35 210.17 2.47 210.04 C2.59 209.9 2.65 209.74
+									 2.65 209.56 ZM2.14 203.57 L2.3 203.44 C1.95 202.9 1.66 202.53 1.42 202.33 C1.18 202.13 0.91
+									 202.03 0.6 202.03 C0.2 202.03 0 202.26 0 202.71 C0 202.95 0.09 203.4 0.27 204.08 L0.86 206.26
+									 C0.94 206.53 0.97 206.71 0.97 206.81 C0.97 206.93 0.93 207.01 0.83 207.04 C0.74 207.07 0.52
+									 207.1 0.19 207.1 L0.19 207.3 C0.56 207.33 1.22 207.44 2.16 207.61 L2.21 207.57 L1.05 203.34
+									 C0.97 203.06 0.93 202.88 0.93 202.79 C0.93 202.67 0.98 202.61 1.1 202.61 C1.3 202.61 1.65 202.93
+									 2.14 203.57 Z" class="st54"/>
+					</g>
+					<g id="shape103-270" v:mID="103" v:groupContext="shape" transform="translate(10.4558,409.873) scale(1,-1)">
+						<title>STIXGeneral-Italic-6a</title>
+						<path d="M4.98 209.57 C4.98 209.41 4.92 209.26 4.79 209.14 C4.67 209.02 4.52 208.96 4.36 208.96 C4.17 208.96
+									 4.01 209.01 3.88 209.13 C3.76 209.25 3.69 209.41 3.69 209.6 C3.69 209.78 3.76 209.93 3.89 210.05
+									 C4.02 210.18 4.17 210.24 4.35 210.24 C4.51 210.24 4.66 210.17 4.78 210.04 C4.91 209.9 4.98 209.75
+									 4.98 209.57 ZM4.57 207.6 L3.29 202.53 C3.03 201.54 2.71 200.81 2.34 200.34 C1.97 199.87 1.51
+									 199.63 0.98 199.63 C0.69 199.63 0.45 199.7 0.27 199.84 C0.09 199.98 0 200.16 0 200.39 C0 200.53
+									 0.05 200.66 0.15 200.77 C0.25 200.88 0.37 200.93 0.51 200.93 C0.83 200.93 0.99 200.78 0.99 200.47
+									 C0.99 200.37 0.96 200.29 0.91 200.23 C0.87 200.17 0.84 200.11 0.84 200.05 C0.84 199.95 0.92
+									 199.9 1.06 199.9 C1.31 199.9 1.52 200.07 1.69 200.39 C1.85 200.71 2.05 201.3 2.26 202.15 L3.15
+									 205.76 C3.28 206.29 3.35 206.62 3.35 206.75 C3.35 206.88 3.3 206.98 3.22 207.04 C3.13 207.1
+									 2.98 207.13 2.76 207.13 L2.43 207.13 L2.43 207.32 C2.8 207.35 3.5 207.45 4.52 207.63 L4.57 207.6
+									 Z" class="st54"/>
+					</g>
+					<g id="shape104-272" v:mID="104" v:groupContext="shape" transform="translate(19.8752,404.847) scale(1,-1)">
+						<title>STIXGeneral-Regular-2264</title>
+						<path d="M9.97 200.4 L0 205.21 L0 205.39 L9.97 210.24 L9.97 209.09 L2.35 205.3 L9.97 201.51 L9.97 200.4 ZM9.97
+									 197.68 L0 197.68 L0 198.84 L9.97 198.84 L9.97 197.68 Z" class="st53"/>
+					</g>
+					<g id="shape105-274" v:mID="105" v:groupContext="shape" transform="translate(33.7115,407.917) scale(1,-1)">
+						<title>STIXGeneral-Italic-3b3</title>
+						<path d="M7.39 210.12 L2.56 203.26 C2.53 202.86 2.52 202.56 2.5 202.37 C2.49 202.17 2.46 201.86 2.41 201.45
+									 C2.37 201.03 2.31 200.71 2.24 200.48 C2.17 200.25 2.08 200 1.97 199.72 C1.85 199.44 1.71 199.24
+									 1.54 199.12 C1.37 199 1.18 198.93 0.95 198.93 C0.5 198.93 0.28 199.23 0.28 199.82 C0.28 200.1
+									 0.38 200.46 0.57 200.89 C0.77 201.33 1.02 201.83 1.34 202.41 C1.66 202.98 1.88 203.4 1.99 203.66
+									 C2.17 205.31 2.26 206.37 2.26 206.85 C2.26 208.37 1.98 209.13 1.41 209.13 C1.23 209.13 1.04
+									 209.02 0.83 208.79 C0.62 208.57 0.43 208.24 0.28 207.79 L0 207.79 C0.43 209.42 1.02 210.24 1.74
+									 210.24 C2.17 210.24 2.46 210.06 2.63 209.7 C2.79 209.34 2.87 208.83 2.87 208.16 C2.87 207.83
+									 2.86 207.47 2.82 207.06 C2.78 206.66 2.74 206.22 2.67 205.73 C2.61 205.24 2.57 204.94 2.56 204.81
+									 L5.7 210.12 L7.39 210.12 Z" class="st53"/>
+					</g>
+					<g id="shape106-276" v:mID="106" v:groupContext="shape" transform="translate(40.4668,404.072) scale(1,-1)">
+						<title>STIXGeneral-Italic-44</title>
+						<path d="M2.45 210.24 L7.34 210.24 C8.91 210.24 10.17 209.83 11.09 209.01 C12.02 208.18 12.49 207.01 12.49
+									 205.5 C12.49 203.41 11.55 201.64 9.67 200.19 C8.42 199.21 6.71 198.72 4.53 198.72 L0 198.72
+									 L0 199 C0.51 199.1 0.84 199.22 0.99 199.36 C1.15 199.5 1.31 199.83 1.45 200.35 L3.6 208.19 C3.73
+									 208.65 3.79 209 3.79 209.23 C3.79 209.48 3.7 209.66 3.51 209.77 C3.32 209.88 2.97 209.95 2.45
+									 209.96 L2.45 210.24 ZM5.61 209.02 L3.53 201.58 C3.27 200.64 3.14 200.08 3.14 199.9 C3.14 199.47
+									 3.54 199.25 4.34 199.25 C6.08 199.25 7.5 199.78 8.59 200.84 C9.2 201.43 9.68 202.19 10.02 203.12
+									 C10.36 204.06 10.53 204.99 10.53 205.92 C10.53 207.34 10.07 208.4 9.15 209.09 C8.6 209.51 7.83
+									 209.71 6.84 209.71 C6.47 209.71 6.19 209.67 6.01 209.58 C5.82 209.49 5.69 209.31 5.61 209.02
+									 Z" class="st53"/>
+					</g>
+					<g id="shape107-278" v:mID="107" v:groupContext="shape" transform="translate(52.714,409.676) scale(1,-1)">
+						<title>STIXGeneral-Italic-41</title>
+						<path d="M7.59 201.99 L4.57 201.99 L4.57 202.19 C4.94 202.21 5.19 202.26 5.32 202.36 C5.45 202.46 5.52 202.62
+									 5.52 202.84 C5.52 202.91 5.51 203.02 5.49 203.17 L5.25 204.78 L2.53 204.78 L1.8 203.41 C1.62
+									 203.08 1.53 202.8 1.53 202.6 C1.53 202.35 1.79 202.21 2.3 202.19 L2.3 201.99 L0 201.99 L0 202.19
+									 C0.28 202.25 0.51 202.38 0.68 202.58 C0.86 202.79 1.18 203.3 1.65 204.12 L5.17 210.24 L5.49
+									 210.24 L6.63 203.41 C6.71 202.9 6.81 202.58 6.93 202.44 C7.04 202.3 7.26 202.21 7.59 202.19
+									 L7.59 201.99 ZM5.19 205.23 L4.63 208.47 L2.79 205.23 L5.19 205.23 Z" class="st54"/>
+					</g>
+				</g>
+			</g>
+		</g>
+		<g id="shape108-280" v:mID="108" v:groupContext="shape" transform="translate(178.637,-73.2153) rotate(30)">
+			<title>AerialDistancePoint</title>
+			<ellipse cx="3.672" cy="206.568" rx="3.672" ry="3.672" class="st55"/>
+		</g>
+		<g id="shape109-282" v:mID="109" v:groupContext="shape" transform="translate(212.415,-74.7676) rotate(30)">
+			<title>GroundDistancePoint</title>
+			<ellipse cx="3.672" cy="206.568" rx="3.672" ry="3.672" class="st56"/>
+		</g>
+		<g id="shape110-284" v:mID="110" v:groupContext="shape" transform="translate(108.657,317.173) rotate(180)">
+			<title>工作表.110</title>
+			<path d="M5.04 210.24 L5.4 210.24 L21.05 210.24" class="st57"/>
+		</g>
+		<g id="shape118-293" v:mID="118" v:groupContext="shape" transform="translate(53.8583,-82.8976)">
+			<title>工作表.118</title>
+			<desc>aerial point</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="23.303" cy="200.24" width="46.61" height="20"/>
+			<rect x="0" y="190.24" width="46.606" height="20" class="st3"/>
+			<text x="4.78" y="202.64" class="st59" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>aerial point</text>		</g>
+		<g id="shape119-296" v:mID="119" v:groupContext="shape" transform="translate(108.639,-103.441)">
+			<title>工作表.119</title>
+			<desc>ground point</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="31.3098" cy="200.24" width="62.62" height="20"/>
+			<rect x="0" y="190.24" width="62.6196" height="20" class="st3"/>
+			<text x="10.14" y="202.64" class="st60" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>ground point</text>		</g>
+		<g id="shape121-299" v:mID="121" v:groupContext="shape" transform="translate(245.673,83.2479) rotate(90)">
+			<title>直线箭头</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M10.62 207.04 L10.62 213.44 L17.01 210.24 L10.62 207.04 Z" class="st61"/>
+			<path d="M10.62 207.04 L10.62 213.44 L17.01 210.24 L10.62 207.04" class="st62"/>
+			<path d="M0 210.24 L10.62 210.24" class="st62"/>
+		</g>
+		<g id="shape122-303" v:mID="122" v:groupContext="shape" transform="translate(55.2756,-128.411)">
+			<title>矩形</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="175.341" width="111.969" height="34.8993" class="st63"/>
+		</g>
+		<g id="shape124-305" v:mID="124" v:groupContext="shape" transform="translate(11.52,-126.111)">
+			<title>工作表.124</title>
+			<desc>Find MNN pairs</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="23.303" cy="191.055" width="46.61" height="38.3701"/>
+			<rect x="0" y="171.87" width="46.606" height="38.3701" class="st3"/>
+			<text x="14.6" y="182.06" class="st64" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Find <tspan x="12.57"
+						dy="1.2em" class="st8">MNN </tspan><tspan x="13.43" dy="1.2em" class="st8">pairs</tspan></text>		</g>
+		<g id="shape126-310" v:mID="126" v:groupContext="shape" transform="translate(11.52,-72.374)">
+			<title>工作表.126</title>
+			<desc>Filter by 3D distance</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="23.303" cy="191.055" width="46.61" height="38.3701"/>
+			<rect x="0" y="171.87" width="46.606" height="38.3701" class="st3"/>
+			<text x="12.8" y="182.06" class="st64" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Filter<v:newlineChar/><tspan
+						x="11.67" dy="1.2em" class="st8">by 3D </tspan><tspan x="6.27" dy="1.2em" class="st8">distance</tspan></text>		</g>
+		<g id="shape127-315" v:mID="127" v:groupContext="shape" transform="translate(55.2756,-74.5512)">
+			<title>矩形.127</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="163.063" width="111.969" height="47.1769" class="st63"/>
+		</g>
+		<g id="shape176-317" v:mID="176" v:groupContext="shape" transform="translate(262.488,-115.842)">
+			<title>Use_midpoint</title>
+			<desc>Candidate shared point</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.8346" cy="202.539" width="77.67" height="15.4018"/>
+			<rect x="0" y="194.838" width="77.6693" height="15.4018" class="st28"/>
+			<text x="0.87" y="204.94" class="st29" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Candidate shared point</text>		</g>
+		<g id="shape177-320" v:mID="177" v:groupContext="shape" transform="translate(197.702,-109.553)">
+			<title>Use_midpoint.177</title>
+			<desc>OR</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="23.4" cy="196.56" width="46.8" height="27.36"/>
+			<rect x="0" y="182.88" width="46.8" height="27.36" class="st3"/>
+			<text x="14.96" y="200.76" class="st65" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>OR</text>		</g>
+		<g id="shape178-323" v:mID="178" v:groupContext="shape" transform="translate(507.6,61.992) rotate(90)">
+			<title>Midpoint_initial_point_to_candidate</title>
+			<path d="M0 210.24 L11.7 210.24" class="st66"/>
+		</g>
+		<g id="shape179-329" v:mID="179" v:groupContext="shape" transform="translate(71.9136,115.225) rotate(-90)">
+			<title>Weighted_initial_point_to_candidate</title>
+			<path d="M0 210.24 L15.53 210.24" class="st66"/>
+		</g>
+		<g id="shape180-334" v:mID="180" v:groupContext="shape" transform="translate(541.417,-119.339)">
+			<title>工作表.180</title>
+			<desc>Fixed Ground camera</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="17.1366" cy="201.844" width="34.28" height="16.7913"/>
+			<rect x="0" y="193.449" width="34.2731" height="16.7913" class="st3"/>
+			<text x="7.36" y="194.64" class="st68" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Fixed <tspan x="3.79"
+						dy="1.2em" class="st8">Ground </tspan><tspan x="3.8" dy="1.2em" class="st8">camera</tspan></text>		</g>
+		<g id="shape182-339" v:mID="182" v:groupContext="shape" transform="translate(206.453,107.342) rotate(-90)">
+			<title>Weighted_initial_point_to_candidate.182</title>
+			<path d="M0 210.24 L15.53 210.24" class="st69"/>
+		</g>
+		<g id="shape183-345" v:mID="183" v:groupContext="shape" transform="translate(326.642,108.327) rotate(-90)">
+			<title>Weighted_initial_point_to_candidate.183</title>
+			<path d="M0 210.24 L15.53 210.24" class="st71"/>
+		</g>
+		<g id="shape209-351" v:mID="209" v:groupContext="shape" transform="translate(706.677,-151.087)">
+			<title>MoveCandidateSharedPointLabel</title>
+			<desc>Candidate shared point</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.8346" cy="202.539" width="77.67" height="15.4018"/>
+			<rect x="0" y="194.838" width="77.6693" height="15.4018" class="st28"/>
+			<text x="0.87" y="204.94" class="st29" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Candidate shared point</text>		</g>
+		<g id="group210-354" transform="translate(631.44,-77.2428)" v:mID="210" v:groupContext="group">
+			<title>FusionAcceptanceCriterion</title>
+			<g id="group211-355" v:mID="211" v:groupContext="group">
+				<title>figure_1</title>
+				<g id="shape212-356" v:mID="212" v:groupContext="shape">
+					<title>工作表.212</title>
+					<rect x="0" y="196.246" width="128.16" height="13.9945" class="st47"/>
+				</g>
+				<g id="group213-358" transform="translate(0.234776,-0.545509)" v:mID="213" v:groupContext="group">
+					<title>工作表.213</title>
+					<g id="shape214-359" v:mID="214" v:groupContext="shape" transform="translate(6.39488E-14,410.507) scale(1,-1)">
+						<title>STIXGeneral-Regular-6d</title>
+						<path d="M11.18 203.46 L7.97 203.46 L7.97 203.68 C8.38 203.72 8.65 203.81 8.76 203.94 C8.87 204.07 8.93 204.36
+									 8.93 204.79 L8.93 207.82 C8.93 208.41 8.84 208.83 8.67 209.09 C8.5 209.35 8.21 209.47 7.79 209.47
+									 C7.45 209.47 7.16 209.4 6.92 209.27 C6.68 209.13 6.44 208.9 6.22 208.58 L6.22 204.86 C6.22 204.39
+									 6.29 204.08 6.43 203.93 C6.57 203.77 6.86 203.69 7.28 203.68 L7.28 203.46 L3.98 203.46 L3.98
+									 203.68 C4.41 203.71 4.69 203.78 4.8 203.9 C4.92 204.01 4.98 204.29 4.98 204.73 L4.98 207.84
+									 C4.98 208.93 4.66 209.47 4.02 209.47 C3.75 209.47 3.45 209.41 3.14 209.29 C2.84 209.17 2.61
+									 209.02 2.46 208.84 C2.33 208.69 2.27 208.61 2.27 208.59 L2.27 204.49 C2.27 204.18 2.34 203.97
+									 2.47 203.87 C2.61 203.77 2.88 203.7 3.27 203.68 L3.27 203.46 L0 203.46 L0 203.68 C0.41 203.69
+									 0.69 203.77 0.82 203.91 C0.96 204.06 1.03 204.34 1.03 204.76 L1.03 208.41 C1.03 208.78 0.99
+									 209.03 0.91 209.17 C0.84 209.31 0.7 209.39 0.52 209.39 C0.37 209.39 0.21 209.37 0.05 209.33
+									 L0.05 209.58 C0.71 209.76 1.4 209.99 2.09 210.24 L2.21 210.2 L2.21 209.11 L2.24 209.11 C2.68
+									 209.57 3.07 209.87 3.41 210.02 C3.75 210.17 4.11 210.24 4.49 210.24 C5.27 210.24 5.79 209.83
+									 6.06 209 C6.82 209.83 7.62 210.24 8.46 210.24 C9.6 210.24 10.16 209.36 10.16 207.59 L10.16 204.6
+									 C10.16 204.27 10.21 204.05 10.31 203.93 C10.41 203.81 10.57 203.73 10.8 203.71 L11.18 203.68
+									 L11.18 203.46 Z" class="st53"/>
+					</g>
+					<g id="shape215-361" v:mID="215" v:groupContext="shape" transform="translate(11.7715,410.507) scale(1,-1)">
+						<title>STIXGeneral-Regular-61</title>
+						<path d="M5.97 204.44 L5.97 204.02 C5.59 203.55 5.15 203.32 4.64 203.32 C4.08 203.32 3.77 203.67 3.7 204.39
+									 L3.68 204.39 C3.05 203.67 2.34 203.32 1.55 203.32 C1.08 203.32 0.71 203.45 0.43 203.72 C0.14
+									 203.99 0 204.37 0 204.85 C0 205.54 0.34 206.11 1.03 206.57 C1.5 206.89 2.39 207.28 3.68 207.77
+									 L3.68 208.56 C3.68 209 3.58 209.33 3.37 209.55 C3.15 209.78 2.88 209.89 2.53 209.89 C2.24 209.89
+									 1.99 209.81 1.8 209.67 C1.6 209.53 1.5 209.36 1.5 209.17 C1.5 209.08 1.52 208.98 1.55 208.87
+									 C1.58 208.76 1.59 208.65 1.59 208.55 C1.59 208.4 1.52 208.26 1.39 208.13 C1.26 208.01 1.1 207.94
+									 0.91 207.94 C0.75 207.94 0.6 208.01 0.47 208.13 C0.34 208.26 0.28 208.42 0.28 208.62 C0.28 209.09
+									 0.53 209.48 1.03 209.8 C1.49 210.09 2.06 210.24 2.73 210.24 C3.52 210.24 4.1 210.02 4.46 209.58
+									 C4.64 209.37 4.75 209.16 4.8 208.95 C4.85 208.74 4.88 208.4 4.88 207.94 L4.88 205.13 C4.88 204.48
+									 5.03 204.16 5.33 204.16 C5.53 204.16 5.74 204.25 5.97 204.44 ZM3.68 205.34 L3.68 207.41 C2.78
+									 207.1 2.15 206.77 1.8 206.44 C1.46 206.13 1.3 205.76 1.3 205.31 C1.3 204.93 1.39 204.65 1.57
+									 204.46 C1.76 204.27 2.01 204.17 2.31 204.17 C2.64 204.17 2.92 204.25 3.17 204.41 C3.37 204.55
+									 3.51 204.69 3.58 204.82 C3.65 204.95 3.68 205.12 3.68 205.34 Z" class="st53"/>
+					</g>
+					<g id="shape216-363" v:mID="216" v:groupContext="shape" transform="translate(18.0174,410.654) scale(1,-1)">
+						<title>STIXGeneral-Regular-78</title>
+						<path d="M6.81 203.61 L3.84 203.61 L3.84 203.83 C4.09 203.85 4.25 203.88 4.32 203.93 C4.4 203.97 4.43 204.06
+									 4.43 204.19 C4.43 204.27 4.4 204.36 4.35 204.45 L3 206.51 L1.84 204.7 C1.64 204.4 1.55 204.19
+									 1.55 204.1 C1.55 203.92 1.74 203.83 2.14 203.83 L2.14 203.61 L0 203.61 L0 203.83 C0.25 203.85
+									 0.43 203.91 0.57 204 C0.7 204.09 0.87 204.29 1.07 204.58 L2.76 207.01 L1.37 209.14 C1.14 209.48
+									 0.95 209.71 0.79 209.83 C0.64 209.96 0.45 210.02 0.23 210.02 L0.1 210.02 L0.1 210.24 L3.15 210.24
+									 L3.15 210.02 C2.73 210.01 2.52 209.9 2.52 209.69 C2.52 209.49 2.74 209.05 3.2 208.38 C3.32 208.21
+									 3.39 208.11 3.4 208.09 C3.45 208.16 3.6 208.37 3.84 208.74 C3.89 208.83 3.95 208.92 4.02 209.02
+									 C4.09 209.12 4.14 209.19 4.18 209.25 C4.21 209.31 4.25 209.37 4.29 209.43 C4.33 209.49 4.35
+									 209.54 4.37 209.58 C4.38 209.63 4.39 209.67 4.39 209.69 C4.39 209.88 4.19 209.99 3.8 210.02
+									 L3.8 210.24 L6.13 210.24 L6.13 210.02 C5.63 210 5.23 209.78 4.93 209.37 L3.71 207.6 L5.6 204.72
+									 C5.98 204.13 6.38 203.83 6.81 203.83 L6.81 203.61 Z" class="st53"/>
+					</g>
+					<g id="shape217-365" v:mID="217" v:groupContext="shape" transform="translate(25.8387,407.326) scale(1,-1)">
+						<title>STIXGeneral-Regular-28</title>
+						<path d="M3.77 197.91 L3.6 197.67 C2.46 198.32 1.57 199.22 0.94 200.36 C0.31 201.49 0 202.71 0 204 C0 206.72
+									 1.21 208.8 3.64 210.24 L3.77 210.01 C2.77 209.15 2.1 208.31 1.77 207.48 C1.43 206.65 1.27 205.5
+									 1.27 204.04 C1.27 202.59 1.44 201.41 1.78 200.5 C2.13 199.6 2.79 198.74 3.77 197.91 Z"
+								class="st53"/>
+					</g>
+					<g id="shape218-367" v:mID="218" v:groupContext="shape" transform="translate(30.7441,407.353) scale(1,-1)">
+						<title>STIXGeneral-Regular-394</title>
+						<path d="M9.24 200.31 L0 200.31 L4.41 210.24 L4.7 210.24 L9.24 200.31 ZM7.01 201.67 L4.17 208.15 L1.3 201.67
+									 L7.01 201.67 Z" class="st53"/>
+					</g>
+					<g id="shape219-369" v:mID="219" v:groupContext="shape" transform="translate(41.3362,410.787) scale(1,-1)">
+						<title>STIXGeneral-Italic-72</title>
+						<path d="M1.93 207.03 L2.17 207.54 C2.5 208.28 2.96 208.96 3.55 209.58 C3.97 210.02 4.36 210.24 4.71 210.24
+									 C4.92 210.24 5.09 210.17 5.21 210.03 C5.34 209.9 5.41 209.72 5.41 209.49 C5.41 209.26 5.35 209.07
+									 5.22 208.92 C5.1 208.77 4.93 208.69 4.71 208.69 C4.53 208.69 4.35 208.82 4.2 209.08 C4.12 209.21
+									 4.04 209.28 3.96 209.28 C3.7 209.28 3.3 208.82 2.76 207.9 C2.42 207.33 2.15 206.79 1.95 206.29
+									 C1.75 205.78 1.47 204.93 1.12 203.74 L0 203.74 L1.19 208.05 C1.35 208.62 1.43 209.03 1.43 209.25
+									 C1.43 209.51 1.24 209.64 0.87 209.64 C0.79 209.64 0.64 209.62 0.41 209.59 L0.41 209.84 L2.7
+									 210.24 L2.74 210.21 L1.93 207.03 Z" class="st53"/>
+					</g>
+					<g id="shape220-371" v:mID="220" v:groupContext="shape" transform="translate(45.8784,412.344) scale(1,-1)">
+						<title>STIXGeneral-Italic-41</title>
+						<path d="M6.34 203.35 L3.82 203.35 L3.82 203.52 C4.12 203.53 4.33 203.58 4.44 203.66 C4.55 203.74 4.61 203.88
+									 4.61 204.06 C4.61 204.12 4.6 204.21 4.59 204.33 L4.38 205.68 L2.11 205.68 L1.5 204.54 C1.35
+									 204.26 1.28 204.03 1.28 203.86 C1.28 203.65 1.49 203.54 1.92 203.52 L1.92 203.35 L0 203.35 L0
+									 203.52 C0.23 203.56 0.42 203.67 0.57 203.85 C0.72 204.02 0.99 204.45 1.38 205.13 L4.32 210.24
+									 L4.59 210.24 L5.54 204.54 C5.6 204.11 5.69 203.84 5.78 203.72 C5.88 203.61 6.07 203.54 6.34
+									 203.52 L6.34 203.35 ZM4.33 206.05 L3.87 208.77 L2.33 206.05 L4.33 206.05 Z" class="st54"/>
+					</g>
+					<g id="shape221-373" v:mID="221" v:groupContext="shape" transform="translate(54.1639,415.78) scale(1,-1)">
+						<title>STIXGeneral-Regular-2c</title>
+						<path d="M0.41 206.66 L0.26 206.94 C1.08 207.49 1.49 208.02 1.49 208.52 C1.49 208.64 1.42 208.71 1.28 208.71
+									 C1.24 208.71 1.18 208.7 1.08 208.68 C0.99 208.66 0.91 208.65 0.85 208.65 C0.28 208.65 0 208.9
+									 0 209.4 C0 209.65 0.08 209.86 0.24 210.01 C0.4 210.16 0.62 210.24 0.88 210.24 C1.22 210.24 1.5
+									 210.12 1.72 209.88 C1.95 209.64 2.06 209.33 2.06 208.96 C2.06 208.51 1.91 208.07 1.61 207.65
+									 C1.31 207.22 0.91 206.9 0.41 206.66 Z" class="st53"/>
+					</g>
+					<g id="shape222-375" v:mID="222" v:groupContext="shape" transform="translate(62.8246,407.353) scale(1,-1)">
+						<title>工作表.222</title>
+						<path d="M9.24 200.31 L0 200.31 L4.41 210.24 L4.7 210.24 L9.24 200.31 ZM7.01 201.67 L4.17 208.15 L1.3 201.67
+									 L7.01 201.67 Z" class="st53"/>
+					</g>
+					<g id="shape223-377" v:mID="223" v:groupContext="shape" transform="translate(73.4167,410.787) scale(1,-1)">
+						<title>工作表.223</title>
+						<path d="M1.93 207.03 L2.17 207.54 C2.5 208.28 2.96 208.96 3.55 209.58 C3.97 210.02 4.36 210.24 4.71 210.24
+									 C4.92 210.24 5.09 210.17 5.21 210.03 C5.34 209.9 5.41 209.72 5.41 209.49 C5.41 209.26 5.35 209.07
+									 5.22 208.92 C5.1 208.77 4.93 208.69 4.71 208.69 C4.53 208.69 4.35 208.82 4.2 209.08 C4.12 209.21
+									 4.04 209.28 3.96 209.28 C3.7 209.28 3.3 208.82 2.76 207.9 C2.42 207.33 2.15 206.79 1.95 206.29
+									 C1.75 205.78 1.47 204.93 1.12 203.74 L0 203.74 L1.19 208.05 C1.35 208.62 1.43 209.03 1.43 209.25
+									 C1.43 209.51 1.24 209.64 0.87 209.64 C0.79 209.64 0.64 209.62 0.41 209.59 L0.41 209.84 L2.7
+									 210.24 L2.74 210.21 L1.93 207.03 Z" class="st53"/>
+					</g>
+					<g id="shape224-379" v:mID="224" v:groupContext="shape" transform="translate(77.7311,412.353) scale(1,-1)">
+						<title>STIXGeneral-Italic-47</title>
+						<path d="M6.92 206.66 L6.92 206.49 C6.58 206.47 6.35 206.41 6.22 206.32 C6.09 206.23 5.99 206.04 5.92 205.75
+									 L5.41 203.82 C4.65 203.39 3.83 203.18 2.96 203.18 C2.02 203.18 1.29 203.44 0.76 203.96 C0.52
+									 204.2 0.33 204.5 0.2 204.87 C0.07 205.24 0 205.6 0 205.95 C0 206.66 0.17 207.33 0.52 207.96
+									 C0.86 208.58 1.32 209.1 1.89 209.5 C2.61 209.99 3.36 210.24 4.16 210.24 C4.66 210.24 5.12 210.16
+									 5.55 209.99 C5.73 209.92 5.88 209.89 6 209.89 C6.25 209.89 6.46 210.01 6.62 210.24 L6.77 210.19
+									 L6.27 208.15 L6.08 208.19 C6.06 208.63 5.93 208.99 5.7 209.28 C5.37 209.69 4.88 209.89 4.24
+									 209.89 C3.44 209.89 2.77 209.55 2.23 208.87 C1.89 208.43 1.62 207.94 1.42 207.39 C1.23 206.84
+									 1.14 206.28 1.14 205.72 C1.14 205.04 1.32 204.51 1.68 204.13 C2.05 203.75 2.56 203.56 3.22 203.56
+									 C3.71 203.56 4.07 203.68 4.31 203.91 C4.37 203.97 4.42 204.06 4.47 204.18 C4.52 204.3 4.6 204.56
+									 4.71 204.95 C4.89 205.55 4.98 205.94 4.98 206.12 C4.98 206.32 4.82 206.43 4.49 206.46 L4.16
+									 206.49 L4.16 206.66 L6.92 206.66 Z" class="st54"/>
+					</g>
+					<g id="shape225-381" v:mID="225" v:groupContext="shape" transform="translate(84.7177,407.326) scale(1,-1)">
+						<title>STIXGeneral-Regular-29</title>
+						<path d="M0 210.01 L0.17 210.24 C1.3 209.57 2.17 208.67 2.81 207.53 C3.45 206.39 3.77 205.19 3.77 203.92
+									 C3.77 201.24 2.56 199.16 0.13 197.67 L0 197.91 C1.01 198.75 1.68 199.58 2.01 200.41 C2.34 201.24
+									 2.5 202.39 2.5 203.88 C2.5 205.37 2.34 206.56 2.01 207.46 C1.68 208.36 1.01 209.21 0 210.01
+									 Z" class="st53"/>
+					</g>
+					<g id="shape226-383" v:mID="226" v:groupContext="shape" transform="translate(92.2659,408.311) scale(1,-1)">
+						<title>STIXGeneral-Regular-2264</title>
+						<path d="M8.32 202.02 L0 206.04 L0 206.19 L8.32 210.24 L8.32 209.28 L1.96 206.12 L8.32 202.95 L8.32 202.02
+									 ZM8.32 199.75 L0 199.75 L0 200.72 L8.32 200.72 L8.32 199.75 Z" class="st53"/>
+					</g>
+					<g id="shape227-385" v:mID="227" v:groupContext="shape" transform="translate(105.174,407.326) scale(1,-1)">
+						<title>STIXGeneral-Regular-31</title>
+						<path d="M4.17 200.28 L0.1 200.28 L0.1 200.5 C0.64 200.53 1.01 200.63 1.21 200.81 C1.4 200.98 1.5 201.27
+									 1.5 201.68 L1.5 208.3 C1.5 208.78 1.36 209.02 1.06 209.02 C0.92 209.02 0.7 208.96 0.4 208.84
+									 L0 208.69 L0 208.9 L2.64 210.24 L2.77 210.2 L2.77 201.4 C2.77 201.08 2.87 200.85 3.07 200.71
+									 C3.26 200.57 3.63 200.5 4.17 200.5 L4.17 200.28 Z" class="st53"/>
+					</g>
+					<g id="shape228-387" v:mID="228" v:groupContext="shape" transform="translate(112.752,410.507) scale(1,-1)">
+						<title>STIXGeneral-Regular-70</title>
+						<path d="M2.27 210.21 L2.27 209.08 C2.89 209.85 3.59 210.24 4.39 210.24 C5.11 210.24 5.7 209.95 6.16 209.36
+									 C6.62 208.77 6.85 208.02 6.85 207.1 C6.85 206.03 6.55 205.13 5.96 204.41 C5.37 203.68 4.63 203.32
+									 3.76 203.32 C3.45 203.32 3.19 203.36 2.98 203.45 C2.77 203.54 2.53 203.7 2.27 203.95 L2.27 201.64
+									 C2.27 201.18 2.35 200.88 2.5 200.75 C2.66 200.61 3.01 200.54 3.57 200.53 L3.57 200.27 L0 200.27
+									 L0 200.52 C0.43 200.56 0.71 200.64 0.84 200.77 C0.97 200.9 1.03 201.15 1.03 201.53 L1.03 208.43
+									 C1.03 208.77 0.99 209 0.91 209.11 C0.84 209.21 0.67 209.27 0.43 209.27 C0.27 209.27 0.15 209.26
+									 0.06 209.25 L0.06 209.49 C0.75 209.7 1.45 209.95 2.18 210.24 L2.27 210.21 ZM2.27 208.38 L2.27
+									 204.76 C2.27 204.54 2.44 204.33 2.78 204.11 C3.11 203.9 3.46 203.79 3.8 203.79 C4.33 203.79
+									 4.76 204.04 5.09 204.54 C5.42 205.04 5.58 205.7 5.58 206.51 C5.58 207.38 5.42 208.07 5.09 208.58
+									 C4.76 209.1 4.32 209.36 3.77 209.36 C3.43 209.36 3.09 209.25 2.76 209.03 C2.43 208.82 2.27 208.6
+									 2.27 208.38 Z" class="st53"/>
+					</g>
+					<g id="shape229-389" v:mID="229" v:groupContext="shape" transform="translate(120.295,410.654) scale(1,-1)">
+						<title>工作表.229</title>
+						<path d="M6.81 203.61 L3.84 203.61 L3.84 203.83 C4.09 203.85 4.25 203.88 4.32 203.93 C4.4 203.97 4.43 204.06
+									 4.43 204.19 C4.43 204.27 4.4 204.36 4.35 204.45 L3 206.51 L1.84 204.7 C1.64 204.4 1.55 204.19
+									 1.55 204.1 C1.55 203.92 1.74 203.83 2.14 203.83 L2.14 203.61 L0 203.61 L0 203.83 C0.25 203.85
+									 0.43 203.91 0.57 204 C0.7 204.09 0.87 204.29 1.07 204.58 L2.76 207.01 L1.37 209.14 C1.14 209.48
+									 0.95 209.71 0.79 209.83 C0.64 209.96 0.45 210.02 0.23 210.02 L0.1 210.02 L0.1 210.24 L3.15 210.24
+									 L3.15 210.02 C2.73 210.01 2.52 209.9 2.52 209.69 C2.52 209.49 2.74 209.05 3.2 208.38 C3.32 208.21
+									 3.39 208.11 3.4 208.09 C3.45 208.16 3.6 208.37 3.84 208.74 C3.89 208.83 3.95 208.92 4.02 209.02
+									 C4.09 209.12 4.14 209.19 4.18 209.25 C4.21 209.31 4.25 209.37 4.29 209.43 C4.33 209.49 4.35
+									 209.54 4.37 209.58 C4.38 209.63 4.39 209.67 4.39 209.69 C4.39 209.88 4.19 209.99 3.8 210.02
+									 L3.8 210.24 L6.13 210.24 L6.13 210.02 C5.63 210 5.23 209.78 4.93 209.37 L3.71 207.6 L5.6 204.72
+									 C5.98 204.13 6.38 203.83 6.81 203.83 L6.81 203.61 Z" class="st53"/>
+					</g>
+				</g>
+			</g>
+		</g>
+		<g id="shape230-391" v:mID="230" v:groupContext="shape" transform="translate(506.52,-8.64)">
+			<title>Returned_native_points</title>
+			<desc>Return native points</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="71.64" cy="196.56" width="143.28" height="27.36"/>
+			<rect x="0" y="182.88" width="143.28" height="27.36" class="st73"/>
+			<text x="16.42" y="200.46" class="st74" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Return native points</text>		</g>
+		<g id="shape231-394" v:mID="231" v:groupContext="shape" transform="translate(840.24,138.24) rotate(90)">
+			<title>Rejected_pair_to_native_points</title>
+			<path d="M0 210.24 L27 210.24" class="st75"/>
+		</g>
+		<g id="shape232-400" v:mID="232" v:groupContext="shape" transform="translate(201.6,-29.592)">
+			<title>Round_continuation</title>
+			<desc>Exit iteration?</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="73.44" cy="191.88" width="146.88" height="36.72"/>
+			<path d="M0 191.88 L73.44 173.52 L146.88 191.88 L73.44 210.24 L0 191.88 Z" class="st77"/>
+			<text x="40.44" y="195.27" class="st78" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Exit iteration?</text>		</g>
+		<g id="shape233-403" v:mID="233" v:groupContext="shape" transform="translate(214.92,-1.188)">
+			<title>End_iterations</title>
+			<desc>Shared structure</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="60.12" cy="201.78" width="120.24" height="16.92"/>
+			<rect x="0" y="193.32" width="120.24" height="16.92" rx="7.2" ry="7.2" class="st79"/>
+			<text x="24.13" y="204.96" class="st80" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Shared structure</text>		</g>
+		<g id="shape236-406" v:mID="236" v:groupContext="shape" transform="translate(485.28,180.648) rotate(90)">
+			<title>End_iteration_path</title>
+			<path d="M0 210.24 L2.48 210.24" class="st81"/>
+		</g>
+		<g id="shape237-412" v:mID="237" v:groupContext="shape" transform="translate(281.16,-17.28)">
+			<title>No_label</title>
+			<desc>Yes</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="10.8" cy="203.4" width="21.6" height="13.68"/>
+			<rect x="0" y="196.56" width="21.6" height="13.68" class="st83"/>
+			<text x="3.37" y="206.64" class="st84" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Yes</text>		</g>
+		<g id="shape238-415" v:mID="238" v:groupContext="shape" v:layerMember="0" transform="translate(201.6,-47.952)">
+			<title>Next_round_search</title>
+			<path d="M0 210.24 L-110.88 210.24 L-110.88 195.19" class="st81"/>
+		</g>
+		<g id="shape239-420" v:mID="239" v:groupContext="shape" transform="translate(98.28,-50.76)">
+			<title>Yes_label</title>
+			<desc>No</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="16.2" cy="203.4" width="32.4" height="13.68"/>
+			<rect x="0" y="196.56" width="32.4" height="13.68" class="st83"/>
+			<text x="9.87" y="206.64" class="st84" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>No</text>		</g>
+		<g id="shape240-423" v:mID="240" v:groupContext="shape" v:layerMember="0" transform="translate(506.52,-22.32)">
+			<title>Round_end_native_pool</title>
+			<path d="M0 210.24 L-12.67 210.24 L-12.67 184.61 L-149.04 184.61" class="st81"/>
+		</g>
+	</g>
+</svg>
